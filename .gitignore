@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# 运行产物
+batch.log
+cache/
+output/
+
+# 输入图片 (用户自行放入)
+raw_input/
+input/
+
+# IDE
+.vscode/
+.idea/
